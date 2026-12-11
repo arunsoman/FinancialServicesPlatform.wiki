@@ -1,27 +1,27 @@
-# MiSME Blueprint v1.0
+**[[Home|🏠 MiSME Blueprint v1.0]]**
 
-## Blueprint Naming
-- [Blueprint = Persona](Blueprint-Naming.md)
+**Model**
+- [[Blueprint-Naming|Blueprint = Persona]]
+- [[Persona-Feature-Matrix|Persona × Feature Matrix]]
+- [[Item-Counts|Item Counts]]
 
-## Capabilities
-- [Universal (§3–§5)](Capabilities-Universal.md)
-- [Manufacturer (§6)](Capabilities-Manufacturer.md)
-- [Dealer / Distributor / Wholesaler (§7)](Capabilities-DealerDistributor.md)
-- [Truck Sales Agent (§8)](Capabilities-TruckSalesAgent.md)
-- [Retail Shop (§9)](Capabilities-RetailShop.md)
-- [Street Vendor (§10)](Capabilities-StreetVendor.md)
-- [Individual / B2C Customer (§11)](Capabilities-IndividualB2C.md)
-- [Embedded Financial Services (§13–§14)](Capabilities-EmbeddedFinancialServices.md)
-- [Reporting & Analytics (§16)](Capabilities-Reporting.md)
+**Universal Capabilities**
+- [[Capabilities-Universal|§3–§5 · Universal Core]]
 
-## Platform
-- [Security & Compliance (§17)](Security-Compliance.md)
-- [Country Configuration (§18)](Country-Configuration.md)
-- [Integration Architecture (§19)](Integration-Architecture.md)
-- [Persona × Feature Matrix (§20)](Persona-Feature-Matrix.md)
-- [Technical Architecture (§21)](Technical-Architecture.md)
-- [Release Priorities (§22)](Release-Priorities.md)
-- [Success Measures (§24)](Success-Measures.md)
+**Personas (Blueprints)**
+- [[Capabilities-Manufacturer|§6 · Manufacturer]]
+- [[Capabilities-DealerDistributor|§7 · Dealer / Distributor]]
+- [[Capabilities-TruckSalesAgent|§8 · Truck Sales Agent]]
+- [[Capabilities-RetailShop|§9 · Retail Shop]]
+- [[Capabilities-StreetVendor|§10 · Street Vendor]]
+- [[Capabilities-IndividualB2C|§11 · Individual / B2C]]
 
-## Reference
-- [Item Counts](Item-Counts.md)
+**Platform Chapters**
+- [[Capabilities-EmbeddedFinancialServices|§13–§14 · Embedded FS]]
+- [[Capabilities-Reporting|§16 · Reporting & Analytics]]
+- [[Security-Compliance|§17 · Security & Compliance]]
+- [[Country-Configuration|§18 · Country Configuration]]
+- [[Integration-Architecture|§19 · Integrations]]
+- [[Technical-Architecture|§21 · Technical Architecture]]
+- [[Release-Priorities|§22 · Release Priorities]]
+- [[Success-Measures|§24 · Success Measures]]

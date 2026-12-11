@@ -1,0 +1,1 @@
+<span style="float:right">**MiSME Master Product Blueprint v1.0** — [[Home|Home]] · [[Capabilities-Universal|Universal]] · [[Capabilities-Manufacturer|Manufacturer]] · [[Capabilities-DealerDistributor|Dealer]] · [[Capabilities-TruckSalesAgent|Truck Agent]] · [[Capabilities-RetailShop|Retail]] · [[Capabilities-StreetVendor|Street Vendor]] · [[Item-Counts|Counts]]</span>

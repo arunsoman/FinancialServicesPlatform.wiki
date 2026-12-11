@@ -1,5 +1,7 @@
 # Capabilities – Universal (§3–§5)
 
+Source: MiSME Master Product Blueprint v1.0, Sections 3–5
+
 These capabilities are common across all organisation business personas and individual customers, subject to eligibility and local financial regulations. Every blueprint starts with a subset of these.
 
 ## §3 Central Back-Office Management
